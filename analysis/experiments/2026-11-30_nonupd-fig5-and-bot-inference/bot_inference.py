@@ -13,7 +13,7 @@ botPlayers[1] -> higher (CLAUDE.md "Bot Round Ground Truth"). Bots never switch,
 (stage N reports on stage N-1) does not matter here.
 
 Run from analysis/:
-    uv run python experiments/2026-11-30_bot-round-inference/bot_inference.py
+    uv run python experiments/2026-11-30_nonupd-fig5-and-bot-inference/bot_inference.py
 """
 
 from __future__ import annotations

@@ -23,7 +23,7 @@ Outputs (outputs/): nonupd_as_updaters.md, bayes-models.json, indiv_fits_summary
 indiv_fits.{png,pdf} (all models), fig5.{png,pdf}, fig5_summary.json
 
 Run from analysis/:
-    uv run python experiments/2026-11-30_nonupd-fig5-top-only/nonupd_as_updaters.py
+    uv run python experiments/2026-11-30_nonupd-fig5-and-bot-inference/nonupd_as_updaters.py
 """
 
 from __future__ import annotations
